@@ -2,13 +2,19 @@
 
 ## 1. Identificação
 
-**Desenvolvimento individual:** Maria Eduarda Silva Parente
+## Squad
+
+| Integrante | Trilha |
+|---|---|
+| _(Felipe Oliveira dos Santos)_ | Ciência de Dados |
+| _(Maria Eduarda Silva Parente)_ | Ciência de Dados |
+
 
 **Trilha desenvolvida:** Ciência de Dados
 
 ## 2. Ferramenta utilizada
 
-Google Sheets (Google Planilhas).
+Google Sheets (Google Planilhas). A planilha completa também está baixada aqui em [Planilha modelo do squad – Desafio 03.xlsx`](analise/Planilha modelo do squad – Desafio 03.xlsx).
 
 ## 3. Link da planilha
 
