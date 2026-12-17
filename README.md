@@ -6,8 +6,8 @@
 
 | Integrante | Trilha |
 |---|---|
-| _(Felipe Oliveira dos Santos)_ | Ciência de Dados |
-| _(Maria Eduarda Silva Parente)_ | Ciência de Dados |
+| _Felipe Oliveira dos Santos_ | Ciência de Dados |
+| _Maria Eduarda Silva Parente_ | Ciência de Dados |
 
 
 **Trilha desenvolvida:** Ciência de Dados
