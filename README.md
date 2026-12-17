@@ -14,7 +14,7 @@
 
 ## 2. Ferramenta utilizada
 
-Google Sheets (Google Planilhas). A planilha completa também está baixada aqui em [`analise/Planilha modelo do squad – Desafio 03.xlsx`](analise/Planilha modelo do squad – Desafio 03.xlsx).
+Google Sheets (Google Planilhas). A planilha completa também está baixada aqui em [`analise/planilha_squad.xlsx`](analise/planilha_squad.xlsx).
 
 ## 3. Link da planilha
 
